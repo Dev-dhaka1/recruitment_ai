@@ -1,0 +1,88 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║              HR RECRUITMENT REPORT — DevDhakaTech            ║
+╚══════════════════════════════════════════════════════════════╝
+
+Candidate : John Doe
+Position  : Senior Python Backend Developer
+Generated : June 12, 2026 at 12:43 PM
+
+================================================================
+
+Candidate Name: John Doe
+Job Title: Senior Python Backend Developer
+
+SECTION 1 — EXECUTIVE SUMMARY
+John Doe is a highly skilled backend developer with a total of three years of experience specializing in Python. He has notable expertise in building REST APIs, automating workflows, and deploying cloud-based applications. His strongest relevant skills include proficiency in Python frameworks such as FastAPI and Django, solid database management abilities, and experience with AWS deployment practices. Overall, John presents himself as a capable candidate who is well-suited for the Senior Python Backend Developer position.
+
+SECTION 2 — CANDIDATE PROFILE
+Full Name      : John Doe
+Email          : johndoe@gmail.com
+Phone          : +91-9876543210
+LinkedIn       : linkedin.com/in/johndoe
+GitHub         : github.com/johndoe
+Location       : Bangalore, India
+Total Experience: 3 years
+Current Role   : Backend Developer at TechSoft Solutions
+
+SECTION 3 — MATCH SCORE
+Overall Score  : 88 / 100
+
+Technical Skills     : 30/35
+Years of Experience  : 15/20
+Education            : 15/15
+Projects/Achievements: 12/15
+Soft Skills          : 8/10
+Certifications       : 5/5
+
+SECTION 4 — KEY STRENGTHS
+Strength 1: Strong Python and Framework Proficiency
+Evidence  : John has built 12 REST APIs using FastAPI and Django that serve over 50,000 daily users, demonstrating his practical proficiency with these frameworks, which is directly relevant to the job requirement.
+
+Strength 2: Database Management
+Evidence  : He successfully migrated a legacy MySQL database to PostgreSQL, resulting in a 35% improvement in query speed. This showcases his strong database skills, which are explicitly needed for the position.
+
+Strength 3: AWS and CI/CD Experience
+Evidence  : John has deployed applications on AWS EC2 using Docker and GitHub Actions CI/CD. These experiences demonstrate his proficiency in AWS deployment, CI/CD processes, and containerization, fulfilling key components of the job description.
+
+SECTION 5 — KEY GAPS
+Gap 1    : Years of Experience
+Reason   : John has a total of 3 years of experience, which meets the minimum requirement but does not exceed it. This may suggest limitations in exposure to deeper or more complex projects.
+
+Gap 2    : AWS Deployment Skills
+Reason   : Although he has experience deploying applications to AWS, there is no indication that he has worked with services beyond EC2, which could impact his versatility in more complex cloud environments.
+
+Gap 3    : AI/ML Familiarity
+Reason   : While John has knowledge in AI/ML, he does not provide specific instances of creating APIs for AI/ML applications, which was noted as a beneficial skill in the job description.
+
+SECTION 6 — FINAL RECOMMENDATION
+STRONGLY RECOMMEND
+John Doe is a highly competent candidate who meets and exceeds a majority of the job requirements for the Senior Python Backend Developer position. His solid technical skills in Python, FastAPI, and Django, combined with legitimate hands-on experience in AWS and CI/CD, make him an excellent fit for the role. While he does have some gaps in experience depth and specialization in AI/ML API creation, his project achievements and overall technical capabilities present a compelling case for his hire and potential impact on the team.
+
+SECTION 7 — INTERVIEW QUESTIONS
+Q1. [BEHAVIORAL] Tell me about a time you faced a significant challenge while developing a REST API. What was the issue, and how did you resolve it?
+    Assesses: Problem-solving skills and ability to manage complexity in API development.
+
+Q2. [BEHAVIORAL] Describe a situation where you had to collaborate with a team to deploy an application. What role did you play, and what obstacles did you face?
+    Assesses: Communication skills and teamwork in a cloud deployment context.
+
+Q3. [BEHAVIORAL] Can you tell me about a time you implemented a caching strategy for a project? What were the results, and how did it impact performance?
+    Assesses: Understanding of performance optimization and ability to translate technical decisions into measurable outcomes.
+
+Q4. [TECHNICAL] Given your experience, can you explain the differences between FastAPI and Django in handling requests? In which scenarios would you prefer one over the other?
+    Assesses: Depth of knowledge in Python frameworks and decision-making based on project requirements.
+
+Q5. [TECHNICAL] How would you approach migrating a large MySQL database to PostgreSQL? What other considerations would you take into account during this migration?
+    Assesses: Technical troubleshooting skills and understanding of database migration challenges.
+
+Q6. [TECHNICAL] Explain how you set up CI/CD using GitHub Actions for your projects. Can you describe any particular workflow that was challenging?
+    Assesses: Practical experience in CI/CD processes and ability to handle complexities during deployment.
+
+Q7. [ROLE-SPECIFIC] In your past role at TechSoft Solutions, how did you ensure high availability for the APIs you built, especially when handling 50,000+ daily users?
+    Assesses: Understanding of scalability and performance in backend systems.
+
+Q8. [ROLE-SPECIFIC] What steps do you take during AWS deployment to ensure that an application is secure and optimized for performance?
+    Assesses: Knowledge of AWS best practices and performance optimization strategies.
+
+Q9. [MOTIVATION] What excites you most about working in a role that focuses on backend development and cloud technologies?
+    Assesses: Candidate

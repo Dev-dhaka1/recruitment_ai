@@ -1,0 +1,81 @@
+resume_task:
+  description: >
+    Read and parse the resume file located at: {resume_path}
+    
+    Extract the following information in a structured format:
+    - Full name and contact details (email, phone, LinkedIn)
+    - Work experience (company, role, duration, key responsibilities, achievements)
+    - Education (degree, institution, year)
+    - Technical skills and tools
+    - Certifications and awards
+    - Projects (name, description, technologies used)
+    - Any notable achievements or metrics
+    
+    Return a clean, structured candidate profile as a detailed summary.
+  expected_output: >
+    A structured candidate profile containing all extracted resume information
+    organized into clear sections: Contact Info, Work Experience, Education,
+    Skills, Certifications, Projects, and Achievements.
+
+scoring_task:
+  description: >
+    Using the extracted candidate profile and the following job description:
+    
+    JOB DESCRIPTION:
+    {job_description}
+    
+    Score the candidate from 0 to 100 using the scoring rules from your knowledge base.
+    
+    Provide:
+    1. Overall score (0-100)
+    2. Score breakdown by category
+    3. Top 3 strengths relevant to this role
+    4. Top 3 gaps or weaknesses
+    5. Final recommendation (Strongly Recommend / Recommend / Maybe / Do Not Recommend)
+  expected_output: >
+    A detailed scoring report with numeric score, category breakdown, strengths,
+    weaknesses, and a clear final recommendation with justification.
+
+interview_task:
+  description: >
+    Based on the candidate's profile and the job description:
+    
+    JOB DESCRIPTION:
+    {job_description}
+    
+    Generate a personalized interview question set following the templates in your 
+    knowledge base. Include:
+    - 3 behavioral questions (STAR format)
+    - 4 technical questions tailored to their specific stack
+    - 2 role-specific questions
+    - 1 motivation/culture question
+    - 1 red flag question (only if gaps or inconsistencies were found)
+    
+    Each question should include a brief note on what it is designed to assess.
+  expected_output: >
+    A numbered list of 10-11 interview questions, each with a category label
+    and a one-line note on what it assesses.
+
+report_task:
+  description: >
+    Compile a complete HR Recruitment Report for the following:
+    
+    Job Title: {job_title}
+    Job Description: {job_description}
+    
+    Using all previous agent outputs (resume parse, score, interview questions),
+    create a professional report that includes:
+    
+    1. Executive Summary
+    2. Candidate Profile Overview
+    3. Match Score & Breakdown
+    4. Key Strengths
+    5. Key Gaps
+    6. Interview Question Bank
+    7. Final Hiring Recommendation
+    8. Next Steps
+    
+    The report should be professional, concise, and ready to share with a hiring manager.
+  expected_output: >
+    A complete, professionally formatted HR recruitment report covering all 
+    sections listed above, ready for a hiring manager to review and act on.

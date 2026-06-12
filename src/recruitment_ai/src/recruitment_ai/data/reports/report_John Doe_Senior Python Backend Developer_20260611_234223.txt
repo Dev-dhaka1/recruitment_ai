@@ -1,0 +1,59 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║              HR RECRUITMENT REPORT — DevDhakaTech            ║
+╚══════════════════════════════════════════════════════════════╝
+
+Candidate : John Doe
+Position  : Senior Python Backend Developer
+Generated : June 11, 2026 at 11:42 PM
+
+================================================================
+
+**Executive Summary:**  
+John Doe is an exceptional candidate for the Senior Python Backend Developer position, possessing extensive experience in backend development, particularly in Python frameworks such as FastAPI and Django. His skills in database management and cloud deployment further enhance his profile.  
+
+**Candidate Profile Overview:**  
+- **Full Name:** John Doe  
+- **Email:** johndoe@gmail.com  
+- **Phone:** +91-9876543210  
+- **LinkedIn:** [linkedin.com/in/johndoe](https://linkedin.com/in/johndoe)  
+- **GitHub:** [github.com/johndoe](https://github.com/johndoe)  
+- **Location:** Bangalore, India  
+
+**Match Score & Category Breakdown:**  
+- **Overall Score:** 88/100  
+- **Score Breakdown:**  
+  - Technical Skills Match: **32/35**  
+  - Years of Experience: **20/20**  
+  - Education: **15/15**  
+  - Relevant Projects/Achievements: **14/15**  
+  - Soft Skills & Communication: **8/10**  
+  - Certifications & Extras: **5/5**  
+
+**Key Strengths:**  
+1. **Proven Technical Expertise:** Demonstrated ability to build and deploy scalable APIs using FastAPI and Django for high user traffic (50,000 daily users).  
+2. **Database Optimization:** Migrated and optimized databases leading to considerable performance improvements (35% query speed enhancement).  
+3. **Cloud Deployment Skills:** Strong background in deploying applications on AWS and utilizing Docker for containerization, ensuring robust CI/CD processes.  
+
+**Key Gaps:**  
+1. **Limited Experience with AI/ML APIs:** Some experience noted, but would benefit from more in-depth exposure in this area.  
+2. **Lack of Extensive CI/CD Experience:** Familiarity limited to GitHub Actions; experience with other tools could enhance robustness.  
+3. **Junior Developer Role Duration:** Brief experience might suggest need for further foundational growth.  
+
+**Final Hiring Recommendation:** Strongly Recommend  
+**Justification:** John Doe’s strong technical background, proven experience in relevant frameworks, and commendable project accomplishments position him as an outstanding candidate, equipped to contribute effectively to the team.  
+
+**Suggested Next Steps:** Consider further discussions with the candidate to address minor gaps, particularly around AI/ML experience, and potential on-the-job growth plans if hired.  
+
+**Interview Question Bank:**  
+1. [Behavioral] Tell me about a time you optimized an API to improve performance.  
+2. [Behavioral] Describe a situation where you had to communicate complex technical information to a non-technical team member.  
+3. [Behavioral] Can you provide an example of a project where you faced significant challenges with your database migration?  
+4. [Technical] Explain your experience with Docker.  
+5. [Technical] Can you walk us through how you implemented Redis caching in one of your APIs?  
+6. [Technical] How do you handle dependencies in your FastAPI or Django projects, especially when deploying them on AWS?  
+7. [Technical] What considerations do you keep in mind when implementing CI/CD processes in your workflow?  
+8. [Role-Specific] What methods do you employ to ensure the reliability and scalability of REST APIs you develop?  
+9. [Role-Specific] Describe your experience in deploying applications on AWS.  
+10. [Motivation] What excites you about working with back-end technologies, particularly in Python, and why do you want to join our company specifically?  
+11. [Red Flag] Considering your transition from a junior developer to a backend developer, how do you plan to bridge the gaps in your knowledge?
